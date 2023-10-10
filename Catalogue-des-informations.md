@@ -2,7 +2,7 @@
 
 Ce catalogue contient une liste de classes d'objets, ainsi que de leurs propriétés et relations.
 
-Pour les individus ou instances, voir les exemples que contient [ce fichier.](https://github.com/perrety/Musical-Composers/files/12846003/Catalogue.des.Informations.xlsx).
+Pour les individus ou instances, voir les exemples que contient [ce fichier](https://github.com/perrety/Musical-Composers/files/12854556/Catalogue.des.Informations.xlsx).
 
 # Objets (avec propriétés)
 
@@ -14,6 +14,9 @@ Pour les individus ou instances, voir les exemples que contient [ce fichier.](ht
 * niveau de formation
 * occupations
 * publications (comédies musicales)
+* nombre d'années d'activité
+* début de l'activité
+* fin de l'activité
 
 ## Oeuvre
 
@@ -40,5 +43,6 @@ Pour les individus ou instances, voir les exemples que contient [ce fichier.](ht
 * personne collabore avec personne
 * oeuvre a pour auteur personne
 * oeuvre a été produite à lieu
+
 
 
