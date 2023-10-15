@@ -4,7 +4,7 @@ Ce projet vise à analyser la population des compositeur.trice.s de comédies mu
 
 ## Problématique
 
-En adoptant une démarche exploratoire, nous proposerons une représentation de la position respective des compositeur.trice.s entre eux / elles, ainsi que de leurs relations, de leurs oeuvres et des productions de celles-ci. Le but est de repérer quel est le profil-type d'un compositeur de comédies musicales: 
+En adoptant une démarche exploratoire, nous proposerons une représentation de la position respective des compositeur.trice.s entre eux / elles, ainsi que de leurs relations, de leurs oeuvres et des productions de celles-ci. Le but est de repérer quel est le profil-type d'un compositeur de comédies musicales. 
 
 ## Phase exploratoire
 
