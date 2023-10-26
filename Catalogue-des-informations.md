@@ -2,7 +2,7 @@
 
 Ce catalogue contient une liste de classes d'objets, ainsi que de leurs propriétés et relations.
 
-Pour les individus ou instances, voir les exemples que contient [ce fichier](https://github.com/perrety/Musical-Composers/files/12854556/Catalogue.des.Informations.xlsx).
+Pour les individus ou instances, voir les exemples que contient [ce fichier](https://github.com/perrety/Musical-Composers/files/12854556/Catalogue.des.Informations.xlsx) (pas à jour).
 
 # Objets (avec propriétés)
 
