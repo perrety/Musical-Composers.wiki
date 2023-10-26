@@ -7,42 +7,73 @@ Pour les individus ou instances, voir les exemples que contient [ce fichier](htt
 # Objets (avec propriétés)
 
 ## Personne
+Les individus, les compositeur.trice.s.
 
 * nom
-* date de naissance
-* origine
 * niveau de formation
-* occupations
-* publications (comédies musicales)
 * nombre d'années d'activité
-* début de l'activité
-* fin de l'activité
 
 ## Oeuvre
+Les comédies musicales.
 
 * nom
 * année de première production
 * nombre de productions majeures (Off/Broadway, Off/West End)
-* début de la production la plus longue
 * durée de la production la plus longue
-* lieu de la production la plus longue
 * type
 * inspiration
 * adaptation
 
 ## Lieu
+Les endroits géographiques.
 
 * nom
 * type
-* type 2
+* emplacement
 * longitude
 * latitude
+
+## Naissance
+Mise au monde.
+
+* date
+
+## Mort
+Décès.
+
+* date
+
+## Métier
+Activité exercée.
+
+* nom
+* définition
+
+## Exercice
+Durée de l'exercice d'un métier
+
+* début
+* fin
+
+## Production
+Durée de la plus longue production d'une comédie musicale.
+
+* début
+* fin
 
 # Relations entre objets
 
 * personne collabore avec personne
-* oeuvre a pour auteur personne
+* personne a créé oeuvre
+* naissance a produit personne
+* mort a affecté personne
+* personne a exercé métier
+* exercice a été fait par personne
+* oeuvre a mené à production
 * oeuvre a été produite à lieu
+* naissance a été faite à lieu
+* mort a été faite à lieu
+* exercice a comme sujet métier
 
 
 
