@@ -28,10 +28,12 @@ Les comédies musicales.
 Les endroits géographiques.
 
 * nom
-* type
-* emplacement
 * longitude
 * latitude
+
+## Type de lieu
+
+* nom
 
 ## Naissance
 Mise au monde.
